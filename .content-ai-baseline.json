@@ -1,0 +1,420 @@
+{
+  "common": {
+    "brand": "Derma Studio",
+    "tagline": "Cilt Bakımı & Medikal Estetik",
+    "whatsapp": {
+      "number": "905553334455",
+      "display": "0555 333 44 55",
+      "url": "https://wa.me/905553334455",
+      "ctaLabel": "WhatsApp ile danışın",
+      "floatingLabel": "WhatsApp ile yazın"
+    },
+    "email": "info@dermastudio.com",
+    "address": "Bağdat Caddesi No:212, Suadiye / İstanbul",
+    "instagram": {
+      "handle": "@dermastudio",
+      "url": "https://instagram.com/dermastudio"
+    },
+    "hours": [
+      {
+        "day": "Pazartesi – Cuma",
+        "time": "09:00 – 20:00"
+      },
+      {
+        "day": "Cumartesi",
+        "time": "10:00 – 18:00"
+      },
+      {
+        "day": "Pazar",
+        "time": "Kapalı"
+      }
+    ]
+  },
+  "nav": {
+    "logo": "Derma Studio",
+    "logoMark": "DS",
+    "links": [
+      {
+        "label": "Anasayfa",
+        "href": "/"
+      },
+      {
+        "label": "Hizmetler",
+        "href": "/#hizmetler"
+      },
+      {
+        "label": "Hakkımızda",
+        "href": "/hakkimizda"
+      },
+      {
+        "label": "İletişim",
+        "href": "/iletisim"
+      }
+    ],
+    "cta": {
+      "label": "Randevu Al",
+      "href": "https://wa.me/905553334455"
+    }
+  },
+  "hero": {
+    "eyebrow": "EST. 2014 · SUADİYE",
+    "title": "Cildine bilimle dokunuyoruz.",
+    "subtitle": "Dermatoloji uzmanlığı ile medikal estetik bir arada. Sertifikalı cihazlar, kişiye özel protokoller ve sade bir klinik deneyim.",
+    "primaryCta": {
+      "label": "Ücretsiz cilt analizi",
+      "href": "https://wa.me/905553334455"
+    },
+    "secondaryCta": {
+      "label": "Hizmetlerimiz",
+      "href": "#hizmetler"
+    },
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1200&q=80",
+    "imageAlt": "Derma Studio kliniği — sade ve klinik atmosfer",
+    "stats": [
+      {
+        "value": "10+",
+        "label": "Yıllık deneyim"
+      },
+      {
+        "value": "12K",
+        "label": "Mutlu hasta"
+      },
+      {
+        "value": "FDA",
+        "label": "Onaylı cihazlar"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "HİZMETLER",
+    "title": "Bilime dayalı, kişiye özel protokoller",
+    "description": "Her cilt biriciktir. Tedavilerimiz, uzman değerlendirmesinin ardından sizin için planlanır.",
+    "items": [
+      {
+        "title": "Klasik Cilt Bakımı",
+        "description": "Cilt tipinize göre derinlemesine temizlik, nemlendirme ve canlandırma protokolü.",
+        "icon": "Sparkles"
+      },
+      {
+        "title": "Hydrafacial",
+        "description": "Hidrasyon, eksfoliasyon ve antioksidan bakımı tek seansta birleştiren cihaz destekli bakım.",
+        "icon": "Droplets"
+      },
+      {
+        "title": "Kimyasal Peeling",
+        "description": "Leke, ton eşitsizliği ve cilt yenilenmesi için kontrollü asit uygulamaları.",
+        "icon": "Layers"
+      },
+      {
+        "title": "Lazer Epilasyon",
+        "description": "FDA onaylı diod lazer ile her cilt tipinde güvenli, kalıcı tüy azaltma.",
+        "icon": "Zap"
+      },
+      {
+        "title": "Leke Tedavisi",
+        "description": "Melazma, güneş ve yaşa bağlı lekelere yönelik kombine protokoller.",
+        "icon": "Sun"
+      },
+      {
+        "title": "Akne Tedavisi",
+        "description": "Aktif akne, akne izi ve sebum dengesizliği için dermatolojik yaklaşım.",
+        "icon": "ShieldCheck"
+      },
+      {
+        "title": "Botoks & Dolgu",
+        "description": "Doğal görünüm odaklı, mimik çizgileri ve hacim kayıplarına ölçülü uygulama.",
+        "icon": "Syringe"
+      },
+      {
+        "title": "Mezoterapi",
+        "description": "Vitamin, mineral ve hyalüronik asit kokteyli ile cilt canlandırma.",
+        "icon": "FlaskConical"
+      },
+      {
+        "title": "Altın İğne (Gold Needle)",
+        "description": "Radyofrekans destekli mikro iğneleme — sıkılaşma ve cilt yenilenmesi.",
+        "icon": "Sparkle"
+      },
+      {
+        "title": "PRP",
+        "description": "Kendi kanınızdan elde edilen plazma ile cildin doğal onarımı.",
+        "icon": "Activity"
+      }
+    ]
+  },
+  "whyUs": {
+    "eyebrow": "NEDEN DERMA STUDIO",
+    "title": "Bir klinikten beklediğiniz her şey, sessiz bir lüksle.",
+    "description": "Sertifikalı cihazlar, dermatoloji eğitimli kadro ve şeffaf süreç. Her adımda neyi neden yaptığımızı biliyorsunuz.",
+    "items": [
+      {
+        "title": "Sertifikalı cihazlar",
+        "description": "FDA ve CE onaylı, periyodik kalibrasyonu yapılan medikal cihazlar.",
+        "icon": "BadgeCheck"
+      },
+      {
+        "title": "Dermatoloji uzmanlığı",
+        "description": "Tüm tedaviler, dermatoloji uzmanı kontrolünde planlanır ve uygulanır.",
+        "icon": "Stethoscope"
+      },
+      {
+        "title": "Kişiye özel protokol",
+        "description": "Cilt analizi, anamnez ve hedeflerinize göre yazılı tedavi planı.",
+        "icon": "FileText"
+      },
+      {
+        "title": "Şeffaf fiyatlandırma",
+        "description": "Ön görüşmede net bilgi — gizli kalem yok, beklenmedik ek ücret yok.",
+        "icon": "Receipt"
+      },
+      {
+        "title": "Steril ortam",
+        "description": "Hastane düzeyinde hijyen protokolleri ve tek kullanımlık sarf malzeme.",
+        "icon": "Shield"
+      },
+      {
+        "title": "Takip ve destek",
+        "description": "Tedavi sonrası kontrol seansları ve WhatsApp üzerinden iletişim.",
+        "icon": "MessageCircle"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "DANIŞANLARIMIZ",
+    "title": "Bizimle yola çıkanların deneyimi",
+    "items": [
+      {
+        "quote": "İlk seansta süreç bana açıkça anlatıldı, beklentilerim gerçekçi biçimde yönetildi. 4 ay sonra cildimde gerçekten fark var.",
+        "name": "Elif K.",
+        "role": "Hydrafacial + Leke Tedavisi"
+      },
+      {
+        "quote": "Aceleye getirilmeden, doktor görüşüyle planlanan bir lazer süreci yaşadım. Klinik hem rahat hem profesyonel.",
+        "name": "Merve A.",
+        "role": "Lazer Epilasyon"
+      },
+      {
+        "quote": "Botoks yaptırırken en çok ‘doğal kalsın’ dedim. Sonuç tam istediğim gibi — abartısız, dinlenmiş bir ifade.",
+        "name": "Selin D.",
+        "role": "Botoks"
+      },
+      {
+        "quote": "Yıllardır mücadele ettiğim akne sorunum için ilk defa gerçek bir tedavi planı çizildi. Sabırlı ve ilgili bir kadro.",
+        "name": "Berk M.",
+        "role": "Akne Tedavisi"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "SIKÇA SORULANLAR",
+    "title": "Aklınızdaki ilk sorular",
+    "items": [
+      {
+        "q": "İlk görüşmede ne oluyor?",
+        "a": "Cilt analizi, anamnez ve hedeflerinizin konuşulduğu yaklaşık 30 dakikalık ücretsiz bir değerlendirme yapılır. Size uygun protokol bu görüşmede netleşir."
+      },
+      {
+        "q": "Tedaviler ağrılı mı?",
+        "a": "Çoğu işlem topikal anestezi veya soğutma ile rahatlıkla uygulanır. Hassasiyetinize göre konfor önlemleri planlanır."
+      },
+      {
+        "q": "Sonuçları ne zaman görürüm?",
+        "a": "Hydrafacial gibi bakımlarda hemen, tedavi protokollerinde ise genellikle 4–8 hafta içinde belirgin değişim gözlenir."
+      },
+      {
+        "q": "Hangi cihazları kullanıyorsunuz?",
+        "a": "FDA / CE onaylı, periyodik kalibrasyonu yapılan medikal sınıf cihazlar tercih ediyoruz. Görüşme sırasında detayını paylaşıyoruz."
+      },
+      {
+        "q": "Fiyatlandırma nasıl yapılıyor?",
+        "a": "Ön görüşmede önerilen protokol ve seans sayısına göre net fiyat verilir. Gizli ek ücret yoktur."
+      },
+      {
+        "q": "Randevuyu nasıl alabilirim?",
+        "a": "WhatsApp üzerinden yazarak veya telefonla arayarak hızlıca randevu oluşturabilirsiniz."
+      }
+    ]
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "HAKKIMIZDA",
+      "title": "Sade, bilimsel ve özen dolu bir klinik.",
+      "description": "Derma Studio, 2014’ten bu yana Suadiye’de dermatoloji uzmanlığı ve medikal estetiği bir araya getiriyor. Hızlı sonuçlar yerine, cildinize uzun vadede iyi gelen bir yaklaşım sunuyoruz.",
+      "image": "https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?w=1200&q=80",
+      "imageAlt": "Derma Studio resepsiyon alanı"
+    },
+    "story": {
+      "eyebrow": "FELSEFE",
+      "title": "Aceleye getirilmeyen güzellik.",
+      "paragraphs": [
+        "Çalışmalarımızın özünde tek bir ilke var: cildin biyolojisine saygı duyan, kanıta dayalı bir bakım. Her tedaviyi cildinizin gerçek ihtiyacına göre planlıyor, gereksiz işlemlere yer vermiyoruz.",
+        "Bu yüzden klinikte sizi yoğun bir randevu trafiği değil, ihtiyacınız kadar zaman karşılıyor. Doktor görüşmesinden uygulamaya, kontrol seansından bakım önerisine kadar her adım dikkatle kurgulanıyor.",
+        "Premium bir klinik deneyiminin abartılı olmak zorunda olmadığına inanıyoruz. Sade, sessiz ve güvenilir — Derma Studio bu üç kelimeyle özetlenebilir."
+      ]
+    },
+    "facility": {
+      "eyebrow": "KLİNİK",
+      "title": "Mekânımız",
+      "description": "Doğal ışık, sessiz odalar ve son teknoloji cihazlar bir arada.",
+      "images": [
+        {
+          "src": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1000&q=80",
+          "alt": "Klinik bekleme alanı"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=1000&q=80",
+          "alt": "Tedavi odası"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1000&q=80",
+          "alt": "Medikal cihaz"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?w=1000&q=80",
+          "alt": "Konsültasyon odası"
+        }
+      ]
+    },
+    "hygiene": {
+      "eyebrow": "HİJYEN & GÜVENLİK",
+      "title": "Hastane düzeyinde protokoller",
+      "description": "Her hastanın güvenliği için titiz bir prosedür izliyoruz. Hijyen, isteğe bağlı değil — standardımız.",
+      "items": [
+        {
+          "title": "Tek kullanımlık sarf",
+          "description": "İğne, kanül ve tüm tek kullanımlık malzemeler hasta bazında açılır.",
+          "icon": "PackageOpen"
+        },
+        {
+          "title": "Otoklav sterilizasyon",
+          "description": "Yeniden kullanılan tüm aletler hastane düzeyinde otoklavda sterilize edilir.",
+          "icon": "Sparkles"
+        },
+        {
+          "title": "Cihaz kalibrasyonu",
+          "description": "Cihazlarımız üretici servis kontrolünden geçer, kayıt altında tutulur.",
+          "icon": "Gauge"
+        },
+        {
+          "title": "Yüzey dezenfeksiyonu",
+          "description": "Her seans sonrası uygulama alanı tıbbi dezenfektanlarla temizlenir.",
+          "icon": "SprayCan"
+        },
+        {
+          "title": "Yazılı onam süreci",
+          "description": "Her tedavi öncesi süreç, riskler ve beklentiler birlikte değerlendirilir.",
+          "icon": "FileSignature"
+        },
+        {
+          "title": "Kayıt ve takip",
+          "description": "Tedavi geçmişiniz dijital olarak saklanır, kontrol seansları planlanır.",
+          "icon": "Folder"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "İLETİŞİM",
+      "title": "Önce bir cilt analizi. Sonrası konuşulur.",
+      "description": "Sorularınız, randevu talepleriniz veya tedavi sonrası ihtiyaçlarınız için en hızlı yol WhatsApp. Aşağıdaki butondan yazabilir, dilerseniz arayabilirsiniz."
+    },
+    "whatsappCard": {
+      "title": "Ücretsiz cilt analizi için yazın",
+      "description": "Cildinizle ilgili durumu kısaca anlatın, uzman ekibimiz size uygun randevu saatini önersin.",
+      "cta": "WhatsApp ile yazın"
+    },
+    "channels": [
+      {
+        "label": "Telefon / WhatsApp",
+        "value": "0555 333 44 55",
+        "href": "tel:+905553334455",
+        "icon": "Phone"
+      },
+      {
+        "label": "E-posta",
+        "value": "info@dermastudio.com",
+        "href": "mailto:info@dermastudio.com",
+        "icon": "Mail"
+      },
+      {
+        "label": "Adres",
+        "value": "Bağdat Caddesi No:212, Suadiye / İstanbul",
+        "href": "https://maps.google.com/?q=Bağdat+Caddesi+212+Suadiye+İstanbul",
+        "icon": "MapPin"
+      },
+      {
+        "label": "Instagram",
+        "value": "@dermastudio",
+        "href": "https://instagram.com/dermastudio",
+        "icon": "Instagram"
+      }
+    ],
+    "map": {
+      "embed": "https://www.google.com/maps?q=Ba%C4%9Fdat%20Caddesi%20212%20Suadiye%20%C4%B0stanbul&output=embed",
+      "title": "Derma Studio konumu"
+    }
+  },
+  "footer": {
+    "brand": "Derma Studio",
+    "description": "Suadiye’de premium cilt bakım ve medikal estetik kliniği. Bilimsel yaklaşım, sessiz lüks.",
+    "columns": [
+      {
+        "title": "Klinik",
+        "links": [
+          {
+            "label": "Anasayfa",
+            "href": "/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/hakkimizda"
+          },
+          {
+            "label": "İletişim",
+            "href": "/iletisim"
+          }
+        ]
+      },
+      {
+        "title": "Hizmetler",
+        "links": [
+          {
+            "label": "Hydrafacial",
+            "href": "/#hizmetler"
+          },
+          {
+            "label": "Lazer Epilasyon",
+            "href": "/#hizmetler"
+          },
+          {
+            "label": "Leke Tedavisi",
+            "href": "/#hizmetler"
+          },
+          {
+            "label": "Botoks & Dolgu",
+            "href": "/#hizmetler"
+          }
+        ]
+      },
+      {
+        "title": "İletişim",
+        "links": [
+          {
+            "label": "0555 333 44 55",
+            "href": "tel:+905553334455"
+          },
+          {
+            "label": "info@dermastudio.com",
+            "href": "mailto:info@dermastudio.com"
+          },
+          {
+            "label": "@dermastudio",
+            "href": "https://instagram.com/dermastudio"
+          }
+        ]
+      }
+    ],
+    "legal": "Tüm hakları saklıdır."
+  }
+}

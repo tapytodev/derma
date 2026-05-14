@@ -1,0 +1,10 @@
+export { commonData } from "./common.data";
+export { navData } from "./nav.data";
+export { heroData } from "./hero.data";
+export { servicesData } from "./services.data";
+export { whyUsData } from "./whyUs.data";
+export { testimonialsData } from "./testimonials.data";
+export { faqData } from "./faq.data";
+export { aboutData } from "./about.data";
+export { contactData } from "./contact.data";
+export { footerData } from "./footer.data";
